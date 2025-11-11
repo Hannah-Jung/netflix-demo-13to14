@@ -1,0 +1,46 @@
+.movie-card {
+  width: 220px;
+  height: 330px;
+  background-size: cover;
+  cursor: pointer;
+  transition: 0.5s;
+}
+
+.overlay {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background: rgba(43, 41, 41, 0.7);
+  opacity: 0;
+  transition: all 0.7s;
+  color: white;
+  font-weight: bold;
+  overflow-wrap: break-word;
+  padding: 20px;
+  font-size: small;
+}
+
+.overlay:hover {
+  opacity: 1;
+}
+
+.movie-card:hover {
+  transform: scale(1.3) translateZ(20px);
+  z-index: 2;
+}
+
+.genre-badge {
+  margin-right: 8px;
+  margin-bottom: 4px;
+}
+
+.overview {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: small;
+  font-weight: 400;
+  margin-top: 10px;
+}

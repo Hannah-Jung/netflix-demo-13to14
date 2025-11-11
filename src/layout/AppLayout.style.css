@@ -1,0 +1,16 @@
+.appLayout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.appLayout>main,
+.appLayout>div.outlet-wrapper {
+  flex-grow: 1;
+}
+
+.outlet-wrapper {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
